@@ -1,0 +1,12 @@
+.movieCard {
+  width: 200px;
+  height: 300px;
+  background-color: rgb(252, 234, 212);
+  padding: 20px;
+}
+
+.movieList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
