@@ -6,8 +6,8 @@ const MovieList = () => {
   const [movies, setMovies] = useState(data);
   return (
     <section className='movieList'>
-      {movies.map((movie) => (
-        <Movie title={movie.title} author={movie.author}/>
+      {movies.map((movie, index) => (
+        <Movie key={index} title={movie.title} author={movie.author}/>
       ))}
     </section>
 
